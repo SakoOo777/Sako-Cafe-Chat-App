@@ -40,7 +40,7 @@ This project implements a high-level security infrastructure:
 
 ## 👤 Author
 
-**Eng. Samaa Al-Din Saeed** - Informatics Engineering (2025)
+**Eng. Samaa Aldeen Saeed** - Informatics Engineering (2025)
 
 ---
 
